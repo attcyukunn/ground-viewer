@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T19:48+09:00",
+ "updatedAt": "2026-12-12T19:53+09:00",
  "errors": [
   {
    "groundName": "玉川野球場",
@@ -9,39 +9,12 @@
  "entries": [
   {
    "groundName": "いせはらサンシャイン・スタジアム",
-   "date": "2026-12-11",
-   "status": "休館日",
-   "times": "",
-   "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2026-12-11&sd=2026-12-11&ed=2026-12-11",
-   "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
-  },
-  {
-   "groundName": "大磯運動公園 野球場",
-   "date": "2026-12-11",
-   "status": "一部空き",
-   "times": "09:00, 11:00, 13:00, 15:00",
-   "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2026-12-11&rc=005&sd=2026-12-11&rc2w=005&ed=2026-12-11",
-   "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
-  },
-  {
-   "groundName": "玉川野球場",
-   "date": "2026-12-11",
-   "status": "一部空き",
-   "times": "09:00, 11:00, 13:00, 15:00, 17:00",
-   "url": "https://www.shisetsu.net/yoyaku/?2128136331&__SANE_MI__=%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8",
-   "directLink": false,
-   "checkedAt": "2026-10-20T06:24+09:00"
-  },
-  {
-   "groundName": "いせはらサンシャイン・スタジアム",
    "date": "2026-12-12",
    "status": "休館日",
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2026-12-12&sd=2026-12-12&ed=2026-12-12",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -50,7 +23,7 @@
    "times": "07:00, 09:00, 11:00, 13:00, 15:00",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2026-12-12&rc=005&sd=2026-12-12&rc2w=005&ed=2026-12-12",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "玉川野球場",
@@ -68,7 +41,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2026-12-13&sd=2026-12-13&ed=2026-12-13",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -77,7 +50,7 @@
    "times": "07:00, 19:00",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2026-12-13&rc=005&sd=2026-12-13&rc2w=005&ed=2026-12-13",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "玉川野球場",
@@ -95,7 +68,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2026-12-14&sd=2026-12-14&ed=2026-12-14",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -104,7 +77,7 @@
    "times": "09:00, 15:00, 17:00, 19:00",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2026-12-14&rc=005&sd=2026-12-14&rc2w=005&ed=2026-12-14",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "玉川野球場",
@@ -122,7 +95,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2026-12-15&sd=2026-12-15&ed=2026-12-15",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -131,7 +104,7 @@
    "times": "09:00, 11:00, 13:00",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2026-12-15&rc=005&sd=2026-12-15&rc2w=005&ed=2026-12-15",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -140,7 +113,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2026-12-16&sd=2026-12-16&ed=2026-12-16",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -149,7 +122,7 @@
    "times": "09:00, 11:00, 13:00, 15:00, 17:00",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2026-12-16&rc=005&sd=2026-12-16&rc2w=005&ed=2026-12-16",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -158,7 +131,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2026-12-17&sd=2026-12-17&ed=2026-12-17",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -167,7 +140,7 @@
    "times": "09:00, 11:00, 13:00, 15:00, 17:00, 19:00",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2026-12-17&rc=005&sd=2026-12-17&rc2w=005&ed=2026-12-17",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -176,16 +149,16 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2026-12-18&sd=2026-12-18&ed=2026-12-18",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
    "date": "2026-12-18",
-   "status": "受付前",
-   "times": "",
+   "status": "一部空き",
+   "times": "09:00, 11:00, 13:00, 15:00, 17:00, 19:00",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2026-12-18&rc=005&sd=2026-12-18&rc2w=005&ed=2026-12-18",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -194,7 +167,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2026-12-19&sd=2026-12-19&ed=2026-12-19",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -203,7 +176,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2026-12-19&rc=005&sd=2026-12-19&rc2w=005&ed=2026-12-19",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -212,7 +185,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2026-12-20&sd=2026-12-20&ed=2026-12-20",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -221,7 +194,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2026-12-20&rc=005&sd=2026-12-20&rc2w=005&ed=2026-12-20",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -230,7 +203,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2026-12-21&sd=2026-12-21&ed=2026-12-21",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -239,7 +212,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2026-12-21&rc=005&sd=2026-12-21&rc2w=005&ed=2026-12-21",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -248,7 +221,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2026-12-22&sd=2026-12-22&ed=2026-12-22",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -257,7 +230,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2026-12-22&rc=005&sd=2026-12-22&rc2w=005&ed=2026-12-22",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -266,7 +239,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2026-12-23&sd=2026-12-23&ed=2026-12-23",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -275,7 +248,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2026-12-23&rc=005&sd=2026-12-23&rc2w=005&ed=2026-12-23",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -284,7 +257,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2026-12-24&sd=2026-12-24&ed=2026-12-24",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -293,7 +266,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2026-12-24&rc=005&sd=2026-12-24&rc2w=005&ed=2026-12-24",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -302,7 +275,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2026-12-25&sd=2026-12-25&ed=2026-12-25",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -311,7 +284,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2026-12-25&rc=005&sd=2026-12-25&rc2w=005&ed=2026-12-25",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -320,7 +293,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2026-12-26&sd=2026-12-26&ed=2026-12-26",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -329,7 +302,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2026-12-26&rc=005&sd=2026-12-26&rc2w=005&ed=2026-12-26",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -338,7 +311,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2026-12-27&sd=2026-12-27&ed=2026-12-27",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -347,7 +320,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2026-12-27&rc=005&sd=2026-12-27&rc2w=005&ed=2026-12-27",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -356,7 +329,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2026-12-28&sd=2026-12-28&ed=2026-12-28",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -365,7 +338,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2026-12-28&rc=005&sd=2026-12-28&rc2w=005&ed=2026-12-28",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -374,7 +347,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2026-12-29&sd=2026-12-29&ed=2026-12-29",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -383,7 +356,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2026-12-29&rc=005&sd=2026-12-29&rc2w=005&ed=2026-12-29",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -392,7 +365,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2026-12-30&sd=2026-12-30&ed=2026-12-30",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -401,7 +374,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2026-12-30&rc=005&sd=2026-12-30&rc2w=005&ed=2026-12-30",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -410,7 +383,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2026-12-31&sd=2026-12-31&ed=2026-12-31",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -419,7 +392,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2026-12-31&rc=005&sd=2026-12-31&rc2w=005&ed=2026-12-31",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -428,7 +401,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-01&sd=2027-01-01&ed=2027-01-01",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -437,7 +410,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-01&rc=005&sd=2027-01-01&rc2w=005&ed=2027-01-01",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -446,7 +419,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-02&sd=2027-01-02&ed=2027-01-02",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -455,7 +428,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-02&rc=005&sd=2027-01-02&rc2w=005&ed=2027-01-02",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -464,7 +437,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-03&sd=2027-01-03&ed=2027-01-03",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -473,7 +446,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-03&rc=005&sd=2027-01-03&rc2w=005&ed=2027-01-03",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -482,7 +455,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-04&sd=2027-01-04&ed=2027-01-04",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -491,7 +464,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-04&rc=005&sd=2027-01-04&rc2w=005&ed=2027-01-04",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -500,7 +473,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-05&sd=2027-01-05&ed=2027-01-05",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -509,7 +482,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-05&rc=005&sd=2027-01-05&rc2w=005&ed=2027-01-05",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -518,7 +491,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-06&sd=2027-01-06&ed=2027-01-06",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -527,7 +500,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-06&rc=005&sd=2027-01-06&rc2w=005&ed=2027-01-06",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -536,7 +509,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-07&sd=2027-01-07&ed=2027-01-07",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -545,7 +518,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-07&rc=005&sd=2027-01-07&rc2w=005&ed=2027-01-07",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -554,7 +527,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-08&sd=2027-01-08&ed=2027-01-08",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -563,7 +536,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-08&rc=005&sd=2027-01-08&rc2w=005&ed=2027-01-08",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -572,7 +545,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-09&sd=2027-01-09&ed=2027-01-09",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -581,7 +554,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-09&rc=005&sd=2027-01-09&rc2w=005&ed=2027-01-09",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -590,7 +563,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-10&sd=2027-01-10&ed=2027-01-10",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -599,7 +572,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-10&rc=005&sd=2027-01-10&rc2w=005&ed=2027-01-10",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -608,7 +581,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-11&sd=2027-01-11&ed=2027-01-11",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -617,7 +590,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-11&rc=005&sd=2027-01-11&rc2w=005&ed=2027-01-11",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -626,7 +599,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-12&sd=2027-01-12&ed=2027-01-12",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -635,7 +608,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-12&rc=005&sd=2027-01-12&rc2w=005&ed=2027-01-12",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -644,7 +617,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-13&sd=2027-01-13&ed=2027-01-13",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -653,7 +626,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-13&rc=005&sd=2027-01-13&rc2w=005&ed=2027-01-13",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -662,7 +635,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-14&sd=2027-01-14&ed=2027-01-14",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -671,7 +644,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-14&rc=005&sd=2027-01-14&rc2w=005&ed=2027-01-14",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -680,7 +653,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-15&sd=2027-01-15&ed=2027-01-15",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -689,7 +662,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-15&rc=005&sd=2027-01-15&rc2w=005&ed=2027-01-15",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -698,7 +671,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-16&sd=2027-01-16&ed=2027-01-16",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -707,7 +680,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-16&rc=005&sd=2027-01-16&rc2w=005&ed=2027-01-16",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -716,7 +689,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-17&sd=2027-01-17&ed=2027-01-17",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -725,7 +698,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-17&rc=005&sd=2027-01-17&rc2w=005&ed=2027-01-17",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -734,7 +707,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-18&sd=2027-01-18&ed=2027-01-18",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -743,7 +716,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-18&rc=005&sd=2027-01-18&rc2w=005&ed=2027-01-18",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -752,7 +725,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-19&sd=2027-01-19&ed=2027-01-19",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -761,7 +734,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-19&rc=005&sd=2027-01-19&rc2w=005&ed=2027-01-19",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -770,7 +743,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-20&sd=2027-01-20&ed=2027-01-20",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -779,7 +752,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-20&rc=005&sd=2027-01-20&rc2w=005&ed=2027-01-20",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -788,7 +761,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-21&sd=2027-01-21&ed=2027-01-21",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -797,7 +770,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-21&rc=005&sd=2027-01-21&rc2w=005&ed=2027-01-21",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -806,7 +779,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-22&sd=2027-01-22&ed=2027-01-22",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -815,7 +788,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-22&rc=005&sd=2027-01-22&rc2w=005&ed=2027-01-22",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -824,7 +797,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-23&sd=2027-01-23&ed=2027-01-23",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -833,7 +806,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-23&rc=005&sd=2027-01-23&rc2w=005&ed=2027-01-23",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -842,7 +815,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-24&sd=2027-01-24&ed=2027-01-24",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -851,7 +824,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-24&rc=005&sd=2027-01-24&rc2w=005&ed=2027-01-24",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -860,7 +833,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-25&sd=2027-01-25&ed=2027-01-25",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -869,7 +842,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-25&rc=005&sd=2027-01-25&rc2w=005&ed=2027-01-25",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -878,7 +851,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-26&sd=2027-01-26&ed=2027-01-26",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -887,7 +860,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-26&rc=005&sd=2027-01-26&rc2w=005&ed=2027-01-26",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -896,7 +869,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-27&sd=2027-01-27&ed=2027-01-27",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -905,7 +878,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-27&rc=005&sd=2027-01-27&rc2w=005&ed=2027-01-27",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -914,7 +887,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-28&sd=2027-01-28&ed=2027-01-28",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -923,7 +896,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-28&rc=005&sd=2027-01-28&rc2w=005&ed=2027-01-28",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -932,7 +905,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-29&sd=2027-01-29&ed=2027-01-29",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -941,7 +914,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-29&rc=005&sd=2027-01-29&rc2w=005&ed=2027-01-29",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -950,7 +923,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-30&sd=2027-01-30&ed=2027-01-30",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -959,7 +932,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-30&rc=005&sd=2027-01-30&rc2w=005&ed=2027-01-30",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -968,7 +941,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-01-31&sd=2027-01-31&ed=2027-01-31",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -977,7 +950,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-01-31&rc=005&sd=2027-01-31&rc2w=005&ed=2027-01-31",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -986,7 +959,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-02-01&sd=2027-02-01&ed=2027-02-01",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -995,7 +968,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-02-01&rc=005&sd=2027-02-01&rc2w=005&ed=2027-02-01",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -1004,7 +977,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-02-02&sd=2027-02-02&ed=2027-02-02",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -1013,7 +986,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-02-02&rc=005&sd=2027-02-02&rc2w=005&ed=2027-02-02",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -1022,7 +995,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-02-03&sd=2027-02-03&ed=2027-02-03",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -1031,7 +1004,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-02-03&rc=005&sd=2027-02-03&rc2w=005&ed=2027-02-03",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "いせはらサンシャイン・スタジアム",
@@ -1040,7 +1013,7 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-02-04&sd=2027-02-04&ed=2027-02-04",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
   },
   {
    "groundName": "大磯運動公園 野球場",
@@ -1049,7 +1022,25 @@
    "times": "",
    "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-02-04&rc=005&sd=2027-02-04&rc2w=005&ed=2027-02-04",
    "directLink": true,
-   "checkedAt": "2026-12-11T19:48+09:00"
+   "checkedAt": "2026-12-12T19:53+09:00"
+  },
+  {
+   "groundName": "いせはらサンシャイン・スタジアム",
+   "date": "2027-02-05",
+   "status": "休館日",
+   "times": "",
+   "url": "https://s-yoyaku.e-kanagawa.lg.jp/isehara/FacilityAvailability/Index/142140/0015?ptn=2&d=2027-02-05&sd=2027-02-05&ed=2027-02-05",
+   "directLink": true,
+   "checkedAt": "2026-12-12T19:53+09:00"
+  },
+  {
+   "groundName": "大磯運動公園 野球場",
+   "date": "2027-02-05",
+   "status": "受付前",
+   "times": "",
+   "url": "https://s-yoyaku.e-kanagawa.lg.jp/oiso/FacilityAvailability/Index/143413/0001?ptn=3&d=2027-02-05&rc=005&sd=2027-02-05&rc2w=005&ed=2027-02-05",
+   "directLink": true,
+   "checkedAt": "2026-12-12T19:53+09:00"
   }
  ]
 }
